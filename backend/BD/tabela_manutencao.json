@@ -1,0 +1,42 @@
+[
+  {
+    "id": "54cc18d8-74e2-430e-a947-4089e9ce2cef",
+    "nome": "Ana Vitória Octaviano",
+    "email": "anaoctaviano@gmail.com",
+    "telefone": "19999665281",
+    "modelo": "volt-s1",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-11-19",
+    "descricao": "Revisão de rotina na moto"
+  },
+  {
+    "id": "54f1e485-3755-44ea-a46f-8cfb2af52cd3",
+    "nome": "João Augusto Santos",
+    "email": "joaosantos@gmail.com",
+    "telefone": "19999883526",
+    "modelo": "volt-pro",
+    "tipo_manutencao": "conserto",
+    "data_entrada": "2026-11-19",
+    "descricao": "Consertar o freio da moto"
+  },
+  {
+    "id": "c1471e73-8f97-4264-bcf2-a0b97422e5b1",
+    "nome": "Lucas Alves",
+    "email": "lucasalves@gmail.com",
+    "telefone": "19876354215",
+    "modelo": "volt-pro",
+    "tipo_manutencao": "conserto",
+    "data_entrada": "2026-11-27",
+    "descricao": "Consertar o pneu da moto"
+  },
+  {
+    "id": "377c1836-e30e-4e54-a761-9b9b10d40bb1",
+    "nome": "Amanda Nogueira",
+    "email": "amandanogueira@gmail.com",
+    "telefone": "19998765243",
+    "modelo": "volt-urban",
+    "tipo_manutencao": "revisao",
+    "data_entrada": "2026-12-04",
+    "descricao": "Revisão geral na moto"
+  }
+]
